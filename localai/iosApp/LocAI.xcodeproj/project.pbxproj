@@ -1,0 +1,309 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* LocAiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000001 /* LocAiApp.swift */; };
+		A10000020000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000020000000000000001 /* ContentView.swift */; };
+		A10000030000000000000001 /* LocAiIosBridge.mm in Sources */ = {isa = PBXBuildFile; fileRef = B10000030000000000000001 /* LocAiIosBridge.mm */; };
+		A10000040000000000000001 /* locai_llama_core.cpp in Sources */ = {isa = PBXBuildFile; fileRef = B10000040000000000000001 /* locai_llama_core.cpp */; };
+		A10000050000000000000001 /* llama.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000050000000000000001 /* llama.xcframework */; };
+		A10000060000000000000001 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000060000000000000001 /* Metal.framework */; };
+		A10000070000000000000001 /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000070000000000000001 /* Accelerate.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* LocAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000010000000000000001 /* LocAiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocAiApp.swift; sourceTree = "<group>"; };
+		B10000020000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10000030000000000000001 /* LocAiIosBridge.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = LocAiIosBridge.mm; sourceTree = "<group>"; };
+		B10000031000000000000001 /* LocAiIosBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LocAiIosBridge.h; sourceTree = "<group>"; };
+		B10000032000000000000001 /* LocAI-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "LocAI-Bridging-Header.h"; sourceTree = "<group>"; };
+		B10000033000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000040000000000000001 /* locai_llama_core.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = locai_llama_core.cpp; path = ../shared_cpp/locai_llama_core.cpp; sourceTree = "<group>"; };
+		B10000041000000000000001 /* locai_llama_core.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = locai_llama_core.h; path = ../shared_cpp/locai_llama_core.h; sourceTree = "<group>"; };
+		B10000050000000000000001 /* llama.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = llama.xcframework; path = Frameworks/llama.xcframework; sourceTree = "<group>"; };
+		B10000060000000000000001 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		B10000070000000000000001 /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C10000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000050000000000000001 /* llama.xcframework in Frameworks */,
+				A10000060000000000000001 /* Metal.framework in Frameworks */,
+				A10000070000000000000001 /* Accelerate.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D10000010000000000000001 /* LocAI */,
+				D10000020000000000000001 /* SharedCpp */,
+				D10000030000000000000001 /* Frameworks */,
+				D10000040000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000010000000000000001 /* LocAI */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000001 /* LocAiApp.swift */,
+				B10000020000000000000001 /* ContentView.swift */,
+				B10000031000000000000001 /* LocAiIosBridge.h */,
+				B10000030000000000000001 /* LocAiIosBridge.mm */,
+				B10000032000000000000001 /* LocAI-Bridging-Header.h */,
+				B10000033000000000000001 /* Info.plist */,
+			);
+			path = LocAI;
+			sourceTree = "<group>";
+		};
+		D10000020000000000000001 /* SharedCpp */ = {
+			isa = PBXGroup;
+			children = (
+				B10000041000000000000001 /* locai_llama_core.h */,
+				B10000040000000000000001 /* locai_llama_core.cpp */,
+			);
+			name = SharedCpp;
+			sourceTree = "<group>";
+		};
+		D10000030000000000000001 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B10000050000000000000001 /* llama.xcframework */,
+				B10000060000000000000001 /* Metal.framework */,
+				B10000070000000000000001 /* Accelerate.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D10000040000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* LocAI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E10000000000000000000001 /* LocAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10000010000000000000001 /* Build configuration list for PBXNativeTarget "LocAI" */;
+			buildPhases = (
+				E20000010000000000000001 /* Compile ComposeApp Kotlin Framework */,
+				E20000020000000000000001 /* Sources */,
+				C10000010000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LocAI;
+			productName = LocAI;
+			productReference = B10000000000000000000001 /* LocAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = F10000000000000000000001 /* Build configuration list for PBXProject "LocAI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D10000000000000000000001;
+			productRefGroup = D10000040000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000000000000000000001 /* LocAI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		E20000010000000000000001 /* Compile ComposeApp Kotlin Framework */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Compile ComposeApp Kotlin Framework";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "cd \"$SRCROOT/..\"\n./gradlew :composeApp:embedAndSignAppleFrameworkForXcode\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E20000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* LocAiApp.swift in Sources */,
+				A10000020000000000000001 /* ContentView.swift in Sources */,
+				A10000030000000000000001 /* LocAiIosBridge.mm in Sources */,
+				A10000040000000000000001 /* locai_llama_core.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		G10000010000000000000001 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		G10000020000000000000001 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		G10000030000000000000001 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../composeApp/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
+					"$(SRCROOT)/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../shared_cpp",
+					"$(SRCROOT)/Frameworks/llama.xcframework/ios-arm64/llama.framework/Headers",
+					"$(SRCROOT)/Frameworks/llama.xcframework/ios-arm64/Headers",
+					"$(SRCROOT)/Frameworks/llama.xcframework/ios-arm64_x86_64-simulator/llama.framework/Headers",
+					"$(SRCROOT)/Frameworks/llama.xcframework/ios-arm64_x86_64-simulator/Headers",
+				);
+				INFOPLIST_FILE = LocAI/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					"ComposeApp",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.locai.app;
+				PRODUCT_NAME = LocAI;
+				SWIFT_OBJC_BRIDGING_HEADER = "LocAI/LocAI-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+		G10000040000000000000001 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../composeApp/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
+					"$(SRCROOT)/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../shared_cpp",
+					"$(SRCROOT)/Frameworks/llama.xcframework/ios-arm64/llama.framework/Headers",
+					"$(SRCROOT)/Frameworks/llama.xcframework/ios-arm64/Headers",
+					"$(SRCROOT)/Frameworks/llama.xcframework/ios-arm64_x86_64-simulator/llama.framework/Headers",
+					"$(SRCROOT)/Frameworks/llama.xcframework/ios-arm64_x86_64-simulator/Headers",
+				);
+				INFOPLIST_FILE = LocAI/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					"ComposeApp",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.locai.app;
+				PRODUCT_NAME = LocAI;
+				SWIFT_OBJC_BRIDGING_HEADER = "LocAI/LocAI-Bridging-Header.h";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F10000000000000000000001 /* Build configuration list for PBXProject "LocAI" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				G10000010000000000000001 /* Debug */,
+				G10000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10000010000000000000001 /* Build configuration list for PBXNativeTarget "LocAI" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				G10000030000000000000001 /* Debug */,
+				G10000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = P10000000000000000000001 /* Project object */;
+}
